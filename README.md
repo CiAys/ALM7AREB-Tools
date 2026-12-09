@@ -4,7 +4,7 @@
 latency tuning, deep cleanup, hardware reports to Telegram, and a password-protected
 native super-engine - all from one portable executable.
 
-> **Telegram:** [@CiAyss](https://t.me/CiAyss) &nbsp;|&nbsp; **TikTok:** [@16222](https://www.tiktok.com/@16222) &nbsp;|&nbsp; **Discord:** @11i4  
+> **Telegram:** [@CiAyss](https://t.me/CiAyss) &nbsp;|&nbsp; **TikTok:** [@59i4](https://www.tiktok.com/@59i4) &nbsp;|&nbsp; **Discord:** @ciayss  
 > *"ALM7AREB sends his greetings."*
 
 ---
@@ -35,7 +35,7 @@ The executable is unsigned. If SmartScreen appears, choose **More info → Run a
 | **2. System Debloat & App Installer** | Chris Titus WinUtil for removing bloat and installing apps. |
 | **3. Pro Gaming & Latency Tweaks** | Ultimate Performance plan, Game Mode, HAGS, TCP tuning and fast DNS. |
 | **4. Custom Tweaks Manager** | Save, run and delete your own `irm \| iex` commands or scripts. |
-| **5. Deep System & RAM Cleanup** | TEMP, Windows Update cache, DNS cache, GPU shader caches and RAMMap. |
+| **5. Deep System & RAM Cleanup** | TEMP, Windows Update cache, DNS cache, GPU shader caches and a 100% native standby-RAM / working-set purger. |
 | **6. PC Hardware Specs & Temps** | CPU, GPU, RAM, disks and live temperatures sent to your own Telegram bot. |
 | **7. CiAys Private** | Password-protected native super-engine: bottleneck audit, hardware-aware gaming profiles, DNS latency doctor, before/after benchmark, native debloat and deep cleaner. |
 
@@ -74,8 +74,8 @@ The executable is unsigned. If SmartScreen appears, choose **More info → Run a
 ## Creator
 
 - Telegram: [@CiAyss](https://t.me/CiAyss)
-- TikTok: [@16222](https://www.tiktok.com/@16222)
-- Discord: @11i4
+- TikTok: [@59i4](https://www.tiktok.com/@59i4)
+- Discord: @ciayss
 
 ---
 

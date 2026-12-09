@@ -13,7 +13,7 @@ native super-engine - all from one portable executable.
 
 Grab the latest Windows build:
 
-**https://github.com/ALM7AREB/ALM7AREB-Tools/releases/latest/download/ALM7AREB-Tools.exe**
+**https://github.com/CiAys/ALM7AREB-Tools/releases/latest/download/ALM7AREB-Tools.exe**
 
 Relative link (works from any mirror): [Download ALM7AREB-Tools.exe](../../releases/latest/download/ALM7AREB-Tools.exe)
 

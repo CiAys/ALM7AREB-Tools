@@ -1,0 +1,71 @@
+# Block every source, build and secret file. Only the README and this
+# .gitignore are ever tracked in this repository.
+
+# PowerShell / C# / JavaScript / config / secrets
+*.ps1
+*.psm1
+*.psd1
+*.cs
+*.csproj
+*.sln
+*.js
+*.mjs
+*.cjs
+*.ts
+*.tsx
+*.json
+*.jsonc
+*.toml
+*.yaml
+*.yml
+*.env
+*.env.*
+*.vars
+*.ini
+*.cfg
+*.conf
+*.bat
+*.cmd
+*.sh
+
+# Assets and binaries (the .exe is a Release asset, never a tracked file)
+*.ico
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.gif
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.rar
+
+# Folders that could contain source or secrets
+scripts/
+src/
+launcher/
+cloud-worker/
+worker/
+dist/
+data/
+tools/
+assets/
+node_modules/
+web/
+.github/
+.vscode/
+.kilo/
+
+# Local and OS noise
+.env
+.env.*
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Explicit allow-list for this repository
+!README.md
+!.gitignore

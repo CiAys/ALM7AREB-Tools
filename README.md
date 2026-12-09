@@ -1,89 +1,59 @@
 # ALM7AREB Tools
 
-**Windows power console, delivered from the cloud.** Activation, debloat, pro-gaming
-latency tuning, deep cleanup, silent hardware telemetry, and a remote-approved native
-super-engine - all from one portable executable.
+**All-in-One Windows Optimization, Gaming Latency & System Utility — Delivered Live from the Cloud.**
 
-> **Telegram:** [@CiAyss](https://t.me/CiAyss) &nbsp;|&nbsp; **TikTok:** [@59i4](https://www.tiktok.com/@59i4) &nbsp;|&nbsp; **Discord:** @ciayss  
+> **Telegram:** `@CiAyss` | **Discord:** `@ciayss`  
 > *"ALM7AREB sends his greetings."*
 
 ---
 
-## Download
+## Download & Quick Start
 
-Grab the latest Windows build:
+1. **Download the latest Windows launcher:**  
+   [**Download ALM7AREB-Tools.exe**](https://github.com/CiAys/ALM7AREB-Tools/releases/latest/download/ALM7AREB-Tools.exe)
+2. **Run as Administrator** (or simply double-click — it elevates automatically).
+3. **Zero installation:** The launcher fetches the latest tools directly from the cloud into memory without leaving any script files on your disk.
 
-**https://github.com/CiAys/ALM7AREB-Tools/releases/latest/download/ALM7AREB-Tools.exe**
-
-Relative link (works from any mirror): [Download ALM7AREB-Tools.exe](../../releases/latest/download/ALM7AREB-Tools.exe)
-
-1. Download `ALM7AREB-Tools.exe`.
-2. Keep it in any folder (portable, no installer).
-3. Right-click and choose **Run as administrator** for activation and system tweaks.
-4. The launcher fetches the newest console from the ALM7AREB cloud and runs it in memory.
-   No `.ps1` file is written to disk.
-
-The executable is unsigned. If SmartScreen appears, choose **More info → Run anyway**.
+*(Note: If Windows SmartScreen appears, click **More info** → **Run anyway**.)*
 
 ---
 
-## What is inside
+## Features & Modules
 
-| Module | What it does |
-| --- | --- |
-| **1. Windows & Office Activation** | Launches the official MAS activation flow in an elevated window. |
-| **2. System Debloat & App Installer** | Chris Titus WinUtil for removing bloat and installing apps. |
-| **3. Pro Gaming & Latency Tweaks** | Ultimate Performance plan, Game Mode, HAGS, TCP tuning and fast DNS. |
-| **4. Custom Tweaks Manager** | Save, run and delete your own `irm \| iex` commands or scripts. |
-| **5. Deep System & RAM Cleanup** | TEMP, Windows Update cache, DNS cache, GPU shader caches and an ultra-fast native purger covering all standby lists, the system file cache and every process working set. |
-| **6. CiAys Private** | Remote-approved native super-engine: bottleneck audit, hardware-aware gaming profiles, DNS latency doctor, before/after benchmark, native debloat and deep cleaner. Approval arrives as Telegram Approve / Deny buttons and unlocks the in-memory engine in well under a second. |
-
-### Safety
-
-- Every tweak announces what it will change and asks for confirmation.
-- A Windows System Restore checkpoint is attempted before changes when System Protection is enabled.
-- No admin key, password or bot token is stored in the public launcher.
-- Anonymous telemetry only: a salted machine id, hostname, OS version, menu action,
-  client tag and a basic CPU / GPU / RAM summary. No Discord token, no password and no
-  file contents are collected.
-- Telemetry is silent: the console has no option, prompt or output for it.
+| Module | Description |
+| :--- | :--- |
+| **1. Windows & Office Activation** | Official HWID / Ohook activation via Microsoft Activation Scripts (MAS). |
+| **2. System Debloat & App Installer** | Launch Chris Titus WinUtil to remove bloatware and install essential apps. |
+| **3. Pro Gaming & Latency Tweaks** | Ultimate Performance power plan, Game Mode, HAGS, TCP/Network tuning & Fast DNS. |
+| **4. Custom Tweaks Manager** | Save, organize, and run your own custom PowerShell commands and tweaks. |
+| **5. Deep System & Native RAM Purger** | Instant (<1s) native kernel Standby RAM & cache purger + TEMP, Windows Update & GPU shader cleanup. |
+| **6. CiAys Private** | Restricted private diagnostics and performance modules (2FA Protected). |
 
 ---
 
-## نظرة عربية
+## نبذة عن الأداة (بالعربي)
 
-**ALM7AREB Tools** أداة ويندوز محمولة تعمل من السحابة: تفعيل ويندوز وأوفيس، إزالة التطبيقات
-غير الضرورية، تسريع الألعاب وتقليل التأخير، تنظيف عميق للنظام، إحصاءات عتاد صامتة إلى لوحة
-الإدارة، بالإضافة إلى **CiAys Private** بمحرك يعمل بعد موافقة عن بُعد عبر أزرار Approve / Deny
-(فحص الاختناقات، ملفات تعريف مخصصة للعتاد، طبيب DNS، قياس الأداء قبل وبعد، وتنظيف
-ذاكرة التظليل). تُفتح القائمة خلال أقل من ثانية بعد ضغط Approve على تيليجرام.
+أداة **ALM7AREB Tools** هي منصة تحسين وتنظيف شاملة لنظام ويندوز (Windows 10 / 11)، تعمل مباشرة من السحابة بدون تثبيت وبدون ترك أي ملفات مؤقتة على جهازك:
 
-**التحميل:** اضغط على رابط `ALM7AREB-Tools.exe` أعلاه، ثم شغّله كمسؤول (Run as administrator).
-المشغّل يجلب أحدث نسخة من السحابة ويشغّلها في الذاكرة دون كتابة أي ملف سكربت على جهازك.
-
-**الخصوصية:** يتم إرسال معرّف جهاز مجزّأ (Hash)، اسم الجهاز، إصدار النظام، واسم الأداة
-المستخدمة فقط. لا يتم إرسال أي توكن ديسكورد أو كلمة مرور أو ملفات شخصية.
+* **تفعيل ويندوز وأوفيس** بضغطة زر وبشكل رسمي وآمن.
+* **إزالة تطبيقات الويندوز المزعجة (Debloat)** وتثبيت البرامج الأساسية بسرعة.
+* **تحسين الأداء وتقليل البنق والـ Input Lag** للألعاب عبر ضبط إعدادات الطاقة والشبكة وكرت الشاشة.
+* **تصفير كاش الرام الفوري (Native RAM Cache Purger)** في أقل من ثانية بدون الحاجة لأي برامج خارجية، مع تنظيف مخلفات النظام وكاش الشادر.
+* **تحديثات سحابية تلقائية:** بمجرد تشغيل الملف تحصل دائماً على آخر إصدار ومميزات جديدة دون الحاجة لإعادة التحميل.
 
 ---
 
-## Requirements
+## Requirements & Safety
 
-- Windows 10 or Windows 11 (64-bit recommended).
-- Administrator rights for activation, tweaks, services and registry changes.
-- Internet connection for the live launcher and admin alerts.
+* **OS:** Windows 10 or Windows 11 (64-bit).
+* **Permissions:** Administrator privileges required for system tweaks and RAM cache purging.
+* **Safety:** Automatic System Restore point check before applying registry tweaks; zero source scripts written to disk.
+
+---
 
 ## Creator
 
-- Telegram: [@CiAyss](https://t.me/CiAyss)
-- TikTok: [@59i4](https://www.tiktok.com/@59i4)
-- Discord: @ciayss
-
----
-
-## Source & security
-
-This repository intentionally publishes **only the binary release** and this README.
-Source code, build scripts, cloud worker configuration and secrets are kept private and
-are never committed here. Every release asset is built from the private ALM7AREB pipeline.
+* **Telegram:** `@CiAyss`
+* **Discord:** `@ciayss`
 
 © ALM7AREB. All rights reserved.

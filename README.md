@@ -36,7 +36,7 @@ The executable is unsigned. If SmartScreen appears, choose **More info → Run a
 | **3. Pro Gaming & Latency Tweaks** | Ultimate Performance plan, Game Mode, HAGS, TCP tuning and fast DNS. |
 | **4. Custom Tweaks Manager** | Save, run and delete your own `irm \| iex` commands or scripts. |
 | **5. Deep System & RAM Cleanup** | TEMP, Windows Update cache, DNS cache, GPU shader caches and an ultra-fast native purger covering all standby lists, the system file cache and every process working set. |
-| **6. CiAys Private** | Remote-approved native super-engine: bottleneck audit, hardware-aware gaming profiles, DNS latency doctor, before/after benchmark, native debloat and deep cleaner. Approval arrives as Telegram Approve / Deny buttons; the engine runs in memory only. |
+| **6. CiAys Private** | Remote-approved native super-engine: bottleneck audit, hardware-aware gaming profiles, DNS latency doctor, before/after benchmark, native debloat and deep cleaner. Approval arrives as Telegram Approve / Deny buttons and unlocks the in-memory engine in well under a second. |
 
 ### Safety
 
@@ -56,7 +56,7 @@ The executable is unsigned. If SmartScreen appears, choose **More info → Run a
 غير الضرورية، تسريع الألعاب وتقليل التأخير، تنظيف عميق للنظام، إحصاءات عتاد صامتة إلى لوحة
 الإدارة، بالإضافة إلى **CiAys Private** بمحرك يعمل بعد موافقة عن بُعد عبر أزرار Approve / Deny
 (فحص الاختناقات، ملفات تعريف مخصصة للعتاد، طبيب DNS، قياس الأداء قبل وبعد، وتنظيف
-ذاكرة التظليل).
+ذاكرة التظليل). تُفتح القائمة خلال أقل من ثانية بعد ضغط Approve على تيليجرام.
 
 **التحميل:** اضغط على رابط `ALM7AREB-Tools.exe` أعلاه، ثم شغّله كمسؤول (Run as administrator).
 المشغّل يجلب أحدث نسخة من السحابة ويشغّلها في الذاكرة دون كتابة أي ملف سكربت على جهازك.
